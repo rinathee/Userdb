@@ -19,5 +19,10 @@
     "password": "Rinsanga123",
     "expirydate": "15-012-2025",
     "Allowoffline": false
+   },
+    {
+    "password": "Rinsanga123",
+    "expirydate": "15-012-2025",
+    "Allowoffline": true
    }
 ]
